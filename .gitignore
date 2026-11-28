@@ -1,0 +1,18 @@
+# Великі вхідні та вихідні дані
+imdb-data/
+imdb-results/
+spark-temp/
+spark-warehouse/
+*.tsv
+*.tsv.gz
+*.parquet
+*.tmp
+# Службові файли
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.venv/
+venv/
+.env
+*.log
